@@ -1,0 +1,17 @@
+# Compiled output
+out/
+*.class
+*.jar
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
